@@ -23,7 +23,7 @@ public class DayCountClient implements ClientModInitializer {
         MainConfig.init();
         KeyInputHandler.register();
 
-        HudElementRegistry.addLast(dayCountHudElement, (guiGraphics, tCounter) -> {
+        HudElementRegistry.addLast(dayCountHudElement, guiGraphics -> {
             Minecraft mc = Minecraft.getInstance();
             if (MainConfig.isDayCountEnabled() && !mc.gui.hud.isHidden() && mc.level != null && mc.gameMode != null) {
                 int currentDay = (int) (mc.level.getOverworldClockTime() / 24000L);
