@@ -1,6 +1,11 @@
 DayCount Changelog
 ==================
 
+1.6.2-Fabric-mc1.20
+-------------------
+Changes
+ - The key to show/hide the day counter no longer has a default key (was B), so it can no longer be pressed by accident. Set one in the controls menu ("Toggle Day Count") if you want to use it. Existing key bindings are kept.
+
 1.6.1-Fabric-mc1.20
 -------------------
 New
