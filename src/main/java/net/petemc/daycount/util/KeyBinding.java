@@ -10,5 +10,5 @@ public class KeyBinding {
 
     public static final KeyMapping.Category DAYCOUNT_CATEGORY = new KeyMapping.Category(Identifier.fromNamespaceAndPath(DayCount.MOD_ID, "day_count"));
 
-    public static final KeyMapping DAYCOUNT_KEY = new KeyMapping(KEY_DAY_COUNT, InputConstants.KEYCODE_B, DAYCOUNT_CATEGORY);
+    public static final KeyMapping DAYCOUNT_KEY = new KeyMapping(KEY_DAY_COUNT, InputConstants.UNKNOWN.getValue(), DAYCOUNT_CATEGORY);
 }
