@@ -1,6 +1,5 @@
 package net.petemc.daycount.client;
 
-import net.minecraft.client.DeltaTracker;
 import net.minecraft.client.Minecraft;
 import net.minecraft.client.gui.GuiGraphicsExtractor;
 import net.neoforged.neoforge.client.gui.GuiLayer;
@@ -18,7 +17,7 @@ public class DayCountHud implements GuiLayer {
     }
 
     @Override
-    public void render(@NotNull GuiGraphicsExtractor guiGraphics, @NotNull DeltaTracker deltaTracker) {
+    public void render(@NotNull GuiGraphicsExtractor guiGraphics) {
         Minecraft mc = Minecraft.getInstance();
         // RenderGuiEvent.Post also fires while the HUD is hidden (F1), so check that here
         if (MainConfig.getDayCountEnabled() && !mc.gui.hud.isHidden() && mc.level != null && mc.gameMode != null) {
