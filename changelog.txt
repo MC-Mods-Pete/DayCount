@@ -1,6 +1,14 @@
 DayCount Changelog
 ==================
 
+1.6.2-NeoForge-mc26.3
+---------------------
+Fixes
+ - The background box option in the config screen now shows its name instead of a raw translation key
+ - The key to show/hide the day counter was set to Numpad 0 by mistake (it should have been B)
+Changes
+ - The key to show/hide the day counter no longer has a default key, so it can no longer be pressed by accident. Set one in the controls menu ("Toggle Day Count") if you want to use it. Existing key bindings are kept; if you still have Numpad 0 and do not want it, use "Reset" in the controls menu.
+
 1.6.1-NeoForge-mc26.3
 ---------------------
 Fixes
