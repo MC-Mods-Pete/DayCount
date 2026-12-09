@@ -14,7 +14,7 @@ public class KeyBinding {
             KEY_DAY_COUNT,
             KeyConflictContext.IN_GAME,
             InputConstants.Type.KEYBOARD,
-            InputConstants.KEY_B,
+            InputConstants.UNKNOWN.getValue(),
             KeyMapping.Category.register(KEY_CATEGORY_DAY_COUNT),
             0);
 }
