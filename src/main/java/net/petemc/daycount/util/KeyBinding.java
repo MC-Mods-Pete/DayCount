@@ -13,5 +13,5 @@ public class KeyBinding {
     public static final KeyMapping.Category DAYCOUNT_CATEGORY = new KeyMapping.Category(Identifier.fromNamespaceAndPath(DayCount.MOD_ID, "day_count"));
 
     public static final KeyMapping DAYCOUNT_KEY = new KeyMapping(KEY_DAY_COUNT, KeyConflictContext.IN_GAME,
-            InputConstants.Type.KEYSYM, GLFW.GLFW_KEY_B, DAYCOUNT_CATEGORY);
+            InputConstants.Type.KEYSYM, GLFW.GLFW_KEY_UNKNOWN, DAYCOUNT_CATEGORY);
 }
