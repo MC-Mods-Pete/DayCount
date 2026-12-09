@@ -15,7 +15,7 @@ public class KeyBinding {
             KEY_DAY_COUNT,
             KeyConflictContext.IN_GAME,
             InputConstants.Type.KEYSYM,
-            GLFW.GLFW_KEY_B,
+            GLFW.GLFW_KEY_UNKNOWN,
             KeyMapping.Category.register(KEY_CATEGORY_DAY_COUNT),
             0);
 }
