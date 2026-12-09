@@ -12,7 +12,7 @@
   "daycount.configuration.textColorWithTransparency": "DayCounter Farbe (mit Transparenz)",
   "daycount.configuration.dayCounterString": "Benutzerdefinierter DayCount-Text",
   "daycount.configuration.useLocaleFormatting": "Locale-Formatierung verwenden",
-  "daycount.configuration.boxEnabled": "Hintergrundbox aktivieren?",
+  "daycount.configuration.isBoxEnabled": "Hintergrundbox aktivieren?",
   "daycount.configuration.boxColorWithTransparency": "Box-Farbe (mit Transparenz)",
 
   "text.autoconfig.daycount.title": "DayCount",
