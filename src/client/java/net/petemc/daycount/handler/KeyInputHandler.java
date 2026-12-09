@@ -25,7 +25,7 @@ public class KeyInputHandler {
 
     public static void register() {
         dayCountKey = KeyMappingHelper.registerKeyMapping(
-                new KeyMapping(KEY_DAY_COUNT, InputConstants.KEYCODE_B, DAY_COUNT_CATEGORY)
+                new KeyMapping(KEY_DAY_COUNT, InputConstants.UNKNOWN.getValue(), DAY_COUNT_CATEGORY)
         );
         registerKeyInputs();
     }
