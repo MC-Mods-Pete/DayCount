@@ -11,5 +11,5 @@ public class KeyBinding {
     public static final String KEY_DAY_COUNT = "key.daycount.day_count";
 
     public static final KeyMapping DAYCOUNT_KEY = new KeyMapping(KEY_DAY_COUNT, KeyConflictContext.IN_GAME,
-            InputConstants.Type.KEYSYM, GLFW.GLFW_KEY_B, KeyMapping.Category.register(Identifier.fromNamespaceAndPath(DayCount.MOD_ID, "day_count")));
+            InputConstants.Type.KEYSYM, GLFW.GLFW_KEY_UNKNOWN, KeyMapping.Category.register(Identifier.fromNamespaceAndPath(DayCount.MOD_ID, "day_count")));
 }
