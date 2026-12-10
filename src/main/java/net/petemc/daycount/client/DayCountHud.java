@@ -2,14 +2,14 @@ package net.petemc.daycount.client;
 
 import net.minecraft.client.Minecraft;
 import net.minecraft.client.gui.GuiGraphicsExtractor;
-import net.neoforged.neoforge.client.gui.GuiLayer;
+import net.neoforged.neoforge.client.gui.HudLayer;
 import net.petemc.daycount.config.MainConfig;
 import net.petemc.daycount.util.ColorUtil;
 import org.jetbrains.annotations.NotNull;
 
 import java.text.NumberFormat;
 
-public class DayCountHud implements GuiLayer {
+public class DayCountHud implements HudLayer {
     public static DayCountHud DAY_COUNT_HUD_INSTANCE;
 
     public static void init() {
@@ -19,7 +19,7 @@ public class DayCountHud implements GuiLayer {
     @Override
     public void render(@NotNull GuiGraphicsExtractor guiGraphics) {
         Minecraft mc = Minecraft.getInstance();
-        // RenderGuiEvent.Post also fires while the HUD is hidden (F1), so check that here
+        // RenderHudEvent.Post also fires while the HUD is hidden (F1), so check that here
         if (MainConfig.getDayCountEnabled() && !mc.gui.hud.isHidden() && mc.level != null && mc.gameMode != null) {
             int currentDay = (int) (mc.level.getOverworldClockTime() / 24000L);
             if ((mc.gameMode.getPlayerMode().isSurvival() || mc.gameMode.getPlayerMode().isCreative()) &&

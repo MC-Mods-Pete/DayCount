@@ -5,7 +5,7 @@ import net.neoforged.bus.api.SubscribeEvent;
 import net.neoforged.fml.common.EventBusSubscriber;
 import net.neoforged.neoforge.client.event.InputEvent;
 import net.neoforged.neoforge.client.event.RegisterKeyMappingsEvent;
-import net.neoforged.neoforge.client.event.RenderGuiEvent;
+import net.neoforged.neoforge.client.event.RenderHudEvent;
 import net.petemc.daycount.DayCount;
 import net.petemc.daycount.client.DayCountHud;
 import net.petemc.daycount.config.MainConfig;
@@ -21,7 +21,7 @@ public class ModClientEvents {
     }
 
     @SubscribeEvent
-    public static void registerGuiOverlays(RenderGuiEvent.Post event) {
+    public static void registerGuiOverlays(RenderHudEvent.Post event) {
         DayCountHud.DAY_COUNT_HUD_INSTANCE.render(event.getGuiGraphics());
     }
 
