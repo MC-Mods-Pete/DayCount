@@ -24,7 +24,7 @@ public class ClientEvents {
         @SubscribeEvent
         public static void registerGuiOverlays(CustomizeGuiOverlayEvent.Chat event) {
 
-            DayCountHud.DAY_COUNT_HUD_INSTANCE.render(event.getGuiGraphics(), null);
+            DayCountHud.DAY_COUNT_HUD_INSTANCE.render(event.getGuiGraphics());
         }
 
         @SubscribeEvent

@@ -1,6 +1,5 @@
 package net.petemc.daycount.client;
 
-import net.minecraft.client.DeltaTracker;
 import net.minecraft.client.Minecraft;
 import net.minecraft.client.gui.GuiGraphicsExtractor;
 import net.petemc.daycount.config.MainConfig;
@@ -15,7 +14,7 @@ public class DayCountHud {
         DAY_COUNT_HUD_INSTANCE = new DayCountHud();
     }
 
-    public void render(GuiGraphicsExtractor guiGraphics, DeltaTracker pDeltaTracker) {
+    public void render(GuiGraphicsExtractor guiGraphics) {
         Minecraft mc = Minecraft.getInstance();
         if (MainConfig.getDayCountEnabled() && !mc.gui.hud.isHidden() && mc.level != null && mc.gameMode != null) {
             int currentDay = (int) (mc.level.getOverworldClockTime() / 24000L);
