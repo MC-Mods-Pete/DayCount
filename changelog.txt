@@ -1,6 +1,13 @@
 DayCount Changelog
 ==================
 
+1.6.3-NeoForge-mc26.4
+---------------------
+Fixes
+ - Works again with current NeoForge 26.4 betas (26.4.0.6-beta and newer); before, the mod could not be loaded there
+Changes
+ - Requires NeoForge 26.4.0.6-beta or newer
+
 1.6.2-NeoForge-mc26.4
 ---------------------
 New
